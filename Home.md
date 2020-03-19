@@ -40,14 +40,10 @@
 ## 2.2. Functional Requirements Specification
 ### 2.2.1. Register
 
-**Use Case Name** : Register
-
-**Actors** : Customer, Marketing, Credit, Contract, Disburse
-
-**Description** 
-
-**Pre-Condition**
-   - Guest must have
-   - Guest must have
+| **Use Case Name** | Register |
+|---|---|
+| **Actors**| Customer, Marketing, Credit, Contract, Disburse|
+| **Description** |  |
+| **Pre-Condition**| - Guest must have<br>   - Guest must have|
 
 ### 2.2.2. 
