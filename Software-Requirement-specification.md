@@ -43,5 +43,6 @@
 | **Actors**| Guest |
 | **Description** | for Guest who wants to register to the customer for an apply for loan |
 | **Pre-Condition**| - Guest must-have mobile phone<br>   - Guest must have|
+| **Main Success scenario**| 1. Select 'Register'<br>2. fill _Mobile number_<br>3. select 'Request OTP'|
 
 ### 2.2.2. 
