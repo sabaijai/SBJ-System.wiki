@@ -1,6 +1,4 @@
 # Table of contents
-=================
-
 <!--ts-->
    [1. INTRODUCTION](#1-INTRODUCTION)
    
@@ -42,8 +40,8 @@
 
 | **Use Case Name** | Register |
 |---|---|
-| **Actors**| Customer, Marketing, Credit, Contract, Disburse|
-| **Description** |  |
-| **Pre-Condition**| - Guest must have<br>   - Guest must have|
+| **Actors**| Guest |
+| **Description** | for Guest who wants to register to the customer for an apply for loan |
+| **Pre-Condition**| - Guest must-have mobile phone<br>   - Guest must have|
 
 ### 2.2.2. 
