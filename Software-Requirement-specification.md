@@ -41,10 +41,19 @@
 | **Use Case Name** | Register |
 |---|---|
 | **Actors**| Guest |
-| **Description** | for Guest who wants to register to the customer for an apply for loan |
-| **Pre-Condition**| - Guest must-have mobile phone<br>   - Guest must have|
+| **Description** | For guest who wants to register to the customer for applying for loan |
+| **Pre-Condition**| |
 | **Main Success scenario**| 1. Press 'Register'<br>2. fill _Mobile number_<br>3. select 'Request OTP'<br>4. fill in _OTP_<br>5. fill _password_ twice for confirm<br>6. Press 'Register'|
 | **Post-Condition** | The account for this guest will be created. |
 | **Extension** |  |
 
 ### 2.2.2. 
+
+| **Use Case Name** | Login to system|
+|---|---|
+| **Actors**| All user |
+| **Description** | For authenticating user to access the system. |
+| **Pre-Condition**| The user must have a registered account. |
+| **Main Success scenario**| 1. Press 'Register'<br>2. fill _Mobile number_<br>3. select 'Request OTP'<br>4. fill in _OTP_<br>5. fill _password_ twice for confirm<br>6. Press 'Register'|
+| **Post-Condition** | The account for this guest will be created. |
+| **Extension** |  |
