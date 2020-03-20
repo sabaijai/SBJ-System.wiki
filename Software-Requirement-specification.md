@@ -43,7 +43,7 @@
 | **Actors**| Guest |
 | **Description** | For guest who wants to register to the customer for applying for loan |
 | **Pre-Condition**| |
-| **Main Success scenario**| 1. Press 'Register'<br>2. fill _Mobile number_<br>3. select 'Request OTP'<br>4. fill in _OTP_<br>5. fill _password_ twice for confirm<br>6. Press 'Register'|
+| **Main Success scenario**| 1. Press 'Register'<br>2. Fill _Mobile number_<br>3. Select 'Request OTP'<br>4. Fill in _OTP_<br>5. Fill _password_ twice for confirm<br>6. Press 'Register'|
 | **Post-Condition** | The account for this guest will be created. |
 | **Extension** |  |
 
@@ -54,6 +54,6 @@
 | **Actors**| All user |
 | **Description** | For authenticating user to access the system. |
 | **Pre-Condition**| The user must have a registered account. |
-| **Main Success scenario**| 1. Press 'Register'<br>2. fill _Mobile number_<br>3. select 'Request OTP'<br>4. fill in _OTP_<br>5. fill _password_ twice for confirm<br>6. Press 'Register'|
+| **Main Success scenario**| |
 | **Post-Condition** | The account for this guest will be created. |
 | **Extension** |  |
