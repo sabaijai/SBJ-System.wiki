@@ -44,6 +44,7 @@
 | **Description** | for Guest who wants to register to the customer for an apply for loan |
 | **Pre-Condition**| - Guest must-have mobile phone<br>   - Guest must have|
 | **Main Success scenario**| 1. Press 'Register'<br>2. fill _Mobile number_<br>3. select 'Request OTP'<br>4. fill in _OTP_<br>5. fill _password_ twice for confirm<br>6. Press 'Register'|
-| **Post-Condition** | The account for this user will be created. |
+| **Post-Condition** | The account for this guest will be created. |
+| **Extension** |  |
 
 ### 2.2.2. 
