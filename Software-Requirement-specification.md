@@ -14,13 +14,18 @@
 
    [2.1. System Environment](#21-System-Environment)
 
-   [2.1.1. System Use Case](#211SystemUseCase)
+   [2.1.1. System Use Case](#211-System-Use-Case)
    
    [2.1.2. Beauty Use Case](#)
 
    [2.2. Functional Requirements Specification](#)
 
-   [2.2.1. Log in to the system](#)
+   [2.2.1. Register](#221-Register)
+
+   [2.2.2. Log in to the system](#222-Log-in-to-the-system)
+
+   [2.2.3. Create a profile](#223-Create-a-profile)
+
    
 <!--te-->
 
@@ -47,9 +52,9 @@
 | **Post-Condition** | The account for this guest will be created. |
 | **Extension** |  |
 
-### 2.2.2. 
+### 2.2.2. Log in to the system
 
-| **Use Case Name** | Log in to system|
+| **Use Case Name** | Log in to the system|
 |---|---|
 | **Actors**| All user |
 | **Description** | For authenticating a user to access the system. |
@@ -58,15 +63,15 @@
 | **Post-Condition** | User can acces to the system. |
 | **Extension** |  |
 
-### 2.2.3. 
+### 2.2.3. Create a profile
 
-| **Use Case Name** | Create application |
+| **Use Case Name** | Create a profile|
 |---|---|
-| **Actors**| Custimer, Marketing |
-| **Description** | Fill in data in apllication. |
-| **Pre-Condition**| User must logged in to th system already. |
-| **Main Success scenario**| |
-| **Post-Condition** | |
+| **Actors**| Customer, Marketing |
+| **Description** | Create customer profile. |
+| **Pre-Condition**| User must be logged in to the system already. |
+| **Main Success scenario**| 1. Press "My Profile"<br> 2. Fill in ID Card information<br> 3. Fill in personal information.<br> 4. fill in work information.<br> 5. Fill in credit information. |
+| **Post-Condition** | User have customer information on system|
 | **Extension** |  |
 
 ### 2.2.x. 
