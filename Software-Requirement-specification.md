@@ -26,6 +26,7 @@
 
    [2.2.3. Create a profile](#223-Create-a-profile)
 
+   [2.2.4. Create an application](#224-create-an-application)
    
 <!--te-->
 
@@ -74,15 +75,15 @@
 | **Post-Condition** | User have customer information on system|
 | **Extension** |  |
 
-### 2.2.x. 
+### 2.2.4. Create an application
 
-| **Use Case Name** | |
+| **Use Case Name** | Create an application |
 |---|---|
-| **Actors**| |
-| **Description** | |
-| **Pre-Condition**| |
-| **Main Success scenario**| |
-| **Post-Condition** | |
+| **Actors**| Customer, Marketing |
+| **Description** | Fill in the loan amount and select length, interest, monthly installment |
+| **Pre-Condition**| Customer must have a profile|
+| **Main Success scenario**| 1. Fill in loan amount.<br> 2. Select length and interest. 3. Press "Apply". |
+| **Post-Condition** | Application is created. |
 | **Extension** |  |
 
 ### 2.2.x. 
