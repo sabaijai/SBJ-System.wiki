@@ -80,10 +80,21 @@
 | **Use Case Name** | Create an application |
 |---|---|
 | **Actors**| Customer, Marketing |
-| **Description** | Fill in the loan amount and select length, interest, monthly installment |
+| **Description** | Fill in the loan amount and select length, interest, monthly instalment |
 | **Pre-Condition**| Customer must have a profile|
-| **Main Success scenario**| 1. Fill in loan amount.<br> 2. Select length and interest. 3. Press "Apply". |
+| **Main Success scenario**| 1. Fill in loan amount.<br> 2. Select length and interest.<br> 3. Press "Apply". |
 | **Post-Condition** | Application is created. |
+| **Extension** |  |
+
+### 2.2.5. 
+
+| **Use Case Name** | |
+|---|---|
+| **Actors**| |
+| **Description** | |
+| **Pre-Condition**| |
+| **Main Success scenario**| |
+| **Post-Condition** | |
 | **Extension** |  |
 
 ### 2.2.x. 
