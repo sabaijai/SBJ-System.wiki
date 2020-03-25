@@ -27,6 +27,8 @@
    [2.2.3. Create a profile](#223-Create-a-profile)
 
    [2.2.4. Create an application](#224-create-an-application)
+
+   [2.2.5. View Application](#225-view-applaction)
    
 <!--te-->
 
@@ -86,15 +88,15 @@
 | **Post-Condition** | Application is created. |
 | **Extension** |  |
 
-### 2.2.5. 
+### 2.2.5. View Application
 
 | **Use Case Name** | View Application |
 |---|---|
 | **Actors**| Credit |
-| **Description** | For credit review data and analys credit information  |
+| **Description** | For credit review data and analyse credit information  |
 | **Pre-Condition**| |
-| **Main Success scenario**| |
-| **Post-Condition** | |
+| **Main Success scenario**| 1. Select "View" on an application that wants to view.<BR> 2. Calculate credit score.<br>|
+| **Post-Condition** | Application status had changed to "Approved" |
 | **Extension** |  |
 
 ### 2.2.x. 
