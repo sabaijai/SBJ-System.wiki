@@ -61,7 +61,7 @@
 | **Description** | For authenticating a user to access the system. |
 | **Pre-Condition**| User must have a registered account. |
 | **Main Success scenario**| 1. Fill 'mobile number'.<br> 2. Fill 'password'.<br> 3. Press "Log In". |
-| **Post-Condition** | User can acces to the system. |
+| **Post-Condition** | User can access to the system. |
 | **Extension** |  |
 
 ### 2.2.3. Create a profile
@@ -88,10 +88,10 @@
 
 ### 2.2.5. 
 
-| **Use Case Name** | |
+| **Use Case Name** | View Application |
 |---|---|
-| **Actors**| |
-| **Description** | |
+| **Actors**| Credit |
+| **Description** | For credit review data and analys credit information  |
 | **Pre-Condition**| |
 | **Main Success scenario**| |
 | **Post-Condition** | |
