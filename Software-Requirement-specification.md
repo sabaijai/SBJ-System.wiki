@@ -62,8 +62,8 @@
 | **Actors**| All user |
 | **Description** | For authenticating a user to access the system. |
 | **Pre-Condition**| User must have a registered account. |
-| **Main Success scenario**| 1. Fill 'mobile number'.<br> 2. Fill 'password'.<br> 3. Press "Log In". |
-| **Post-Condition** | User can access to the system. |
+| **Main Success scenario**| 1. User fill 'username' and 'password'.<br> 2. Press "Log In".<br> 3. User is authenticated against the credentials.<br> 4. If the authentication is successful, the default dashboard screen and the privileged menu is presented |
+| **Post-Condition** | The dashboard screen and the privileged menu are available to user. |
 | **Extension** |  |
 
 ### 2.2.3. Create a profile
@@ -72,7 +72,7 @@
 |---|---|
 | **Actors**| Customer, Marketing |
 | **Description** | Create customer profile. |
-| **Pre-Condition**| User must be logged in to the system already. |
+| **Pre-Condition**| User must be logged in to the system. |
 | **Main Success scenario**| 1. Press "My Profile"<br> 2. Fill in ID Card information<br> 3. Fill in personal information.<br> 4. fill in work information.<br> 5. Fill in credit information. |
 | **Post-Condition** | User have customer information on system|
 | **Extension** |  |
@@ -97,6 +97,30 @@
 | **Pre-Condition**| |
 | **Main Success scenario**| 1. Select "View" on an application that wants to view.<BR> 2. Calculate credit score.<br>|
 | **Post-Condition** | Application status had changed to "Approved" |
+| **Extension** |  |
+
+### 2.2.6. NCB
+
+#### 2.2.6.1. Search credit information.
+
+| **Use Case Name** | Search credit information |
+|---|---|
+| **Actors**| Credit |
+| **Description** | User search customers to view customer credit information. |
+| **Pre-Condition**| User must be logged in to the system and have privileges to view credit information |
+| **Main Success scenario**| 1. User fill in required search criteria.<br> 2. The customer who was in our database is shown.<br> 3. User select customer to view history credit information.<br> 4. History credit information in our database is shown<br> 5. User select "view recent" on NCB.<br> 6. Show current customer profile from NCB. <br> 7. User select view credit information from NCB.<br> 8. Save and show current credit information from NCB. |
+| **Post-Condition** | |
+| **Extension** |  |
+
+### 2.2.x. 
+
+| **Use Case Name** | |
+|---|---|
+| **Actors**| |
+| **Description** | |
+| **Pre-Condition**| |
+| **Main Success scenario**| |
+| **Post-Condition** | |
 | **Extension** |  |
 
 ### 2.2.x. 
