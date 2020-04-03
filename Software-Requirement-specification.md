@@ -108,7 +108,7 @@
 | **Actors**| Credit |
 | **Description** | User search customers to view customer credit information. |
 | **Pre-Condition**| User must be logged in to the system and have privileges to view credit information |
-| **Main Success scenario**| 1. User fill in required search criteria.<br> 2. If matched to customer in database the customer who was in our database is shown.<br> 2.1. User select customer to view history credit information.<br> 2.2. History credit information in our database is shown<br> 2.3. User select "view recent" on NCB.<br> 3. Search and show customers from NCB. <br> 4. User select view credit information from NCB.<br> 5. Save and show current credit information from NCB. |
+| **Main Success scenario**| 1. User fill in required search criteria.<br> 2. If matched to customer in database the customer who was in our database is shown.<br> &nbsp;&nbsp;2.1. User select customer to view history credit information.<br> &nbsp;&nbsp;2.2. History credit information in our database is shown<br> &nbsp;&nbsp;2.3. User select "view recent" on NCB.<br> 3. Search and show customers from NCB. <br> 4. User select view credit information from NCB.<br> 5. Save and show current credit information from NCB. |
 | **Post-Condition** | |
 | **Extension** |  |
 
