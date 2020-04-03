@@ -29,6 +29,14 @@
    [2.2.4. Create an application](#224-create-an-application)
 
    [2.2.5. View Application](#225-view-applaction)
+
+   [2.2.6. NCB](#226-NCB)
+
+   [2.2.6.1. Search credit information](#2261-Search-credit-information)
+
+   [2.2.7. Accounting](#227-Accounting)
+
+   [2.2.7..1 Disburse](#2271-Disburse)
    
 <!--te-->
 
@@ -113,6 +121,8 @@
 | **Extension** |  |
 
 ### 2.2.7. Accounting
+
+#### 2.2.7..1 Accounting
 
 | **Use Case Name** | Disburse |
 |---|---|
