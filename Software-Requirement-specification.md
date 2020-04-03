@@ -112,14 +112,14 @@
 | **Post-Condition** | |
 | **Extension** |  |
 
-### 2.2.x. 
+### 2.2.7. Accounting
 
-| **Use Case Name** | |
+| **Use Case Name** | Disburse |
 |---|---|
 | **Actors**| |
-| **Description** | |
-| **Pre-Condition**| |
-| **Main Success scenario**| |
+| **Description** | User Upload disburse file and convert to contract and customer and send it to Xero system. |
+| **Pre-Condition**| User must be logged in to the system and have privileges to disburse. |
+| **Main Success scenario**| 1. User upload disburse file.<br> 2. System convert file to account and customer and show us.<br> 3. User review data and save to database.<br> 4. User submits to send data to Xero system|
 | **Post-Condition** | |
 | **Extension** |  |
 
